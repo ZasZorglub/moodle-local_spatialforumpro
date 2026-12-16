@@ -1,6 +1,6 @@
 # Spatial forum Pro for Moodle
 
-Spatial forum Pro adds participation analytics, a cross-forum moderation overview, and a scheduled weekly summary to the existing Spatial forum activity. It depends on `mod_spatialforum` 0.14.0-rc.2 or newer. Installing or removing Pro does not migrate or alter forum content.
+Spatial forum Pro adds participation analytics, a cross-forum moderation overview, and a scheduled weekly summary to the existing Spatial forum activity. It depends on `mod_spatialforum` build 2026111600 or newer. Installing or removing Pro does not migrate or alter forum content.
 
 ## Install and use
 

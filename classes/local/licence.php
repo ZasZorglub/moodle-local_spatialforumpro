@@ -58,6 +58,10 @@ final class licence {
      */
     public static function public_key(): string {
         global $CFG;
+        // PHPUnit uses ephemeral keys even when testing the exact distribution ZIP.
+        if (defined('PHPUNIT_TEST') && PHPUNIT_TEST && isset($CFG->local_spatialforumpro_publickey)) {
+            return trim((string) $CFG->local_spatialforumpro_publickey);
+        }
         $path = __DIR__ . '/../../public-key.pem';
         if (is_readable($path)) {
             return trim((string) file_get_contents($path));
